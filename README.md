@@ -17,17 +17,16 @@
 
 ---
 
-## 👩‍💻 Sobre mí
+##  Sobre mí
 
 Soy **desarrolladora Full Stack y analista de datos en formación**, estudiante del Tecnólogo en Análisis y Desarrollo de Software del SENA. Me apasiona la **automatización de procesos**, disfruto aprender tecnologías nuevas y trabajo bien en equipo: me gusta liderar, mediar y mantener la comunicación clara.
 
-- 🔭 Construyendo mi portafolio profesional con **React + ASP.NET Core**
-- 🌱 Aprendiendo más sobre arquitectura limpia, pruebas y datos
-- 🤝 Abierta a colaborar y a conocer gente del mundo tech
+-  Construyendo mi portafolio profesional con **React + ASP.NET Core**
+-  Aprendiendo más sobre arquitectura limpia, pruebas y datos
+-  Abierta a colaborar y a conocer gente del mundo tech
 
 ---
 
-## 🎮 Mis contribuciones, en modo Tetris
 
 <p align="center">
   <picture>
@@ -37,11 +36,11 @@ Soy **desarrolladora Full Stack y analista de datos en formación**, estudiante 
   </picture>
 </p>
 
-<p align="center"><sub>Cada bloque es un día de código: las piezas caen y encajan en mi gráfico de contribuciones 🧩</sub></p>
+<p align="center"><sub>Cada bloque es un día de código</sub></p>
 
 ---
 
-## 🛠️ Tecnologías
+##  Tecnologías
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=dotnet,cs,react,ts,js,html,css,tailwind,python,nodejs,express,flutter,dart&perline=13" alt="Lenguajes y frameworks" />
@@ -51,7 +50,7 @@ Soy **desarrolladora Full Stack y analista de datos en formación**, estudiante 
 
 ---
 
-## 🚀 Proyectos destacados
+##  Proyectos destacados
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
@@ -63,7 +62,7 @@ Soy **desarrolladora Full Stack y analista de datos en formación**, estudiante 
 
 ---
 
-## 📊 Estadísticas de GitHub
+##  Estadísticas de GitHub
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=l-o-a11&show_icons=true&hide_border=true&bg_color=0,FFF1E6,FDE2E4&title_color=6C7FD8&icon_color=8BC4B0&text_color=3d3d5c" alt="Estadísticas" />
@@ -76,7 +75,7 @@ Soy **desarrolladora Full Stack y analista de datos en formación**, estudiante 
 
 ---
 
-## 📫 Contacto
+##  Contacto
 
 ¿Hablamos? Escríbeme por [LinkedIn](https://www.linkedin.com/in/laura-ospina-4750b0363/) o deja una ⭐ si algún proyecto te sirvió.
 
